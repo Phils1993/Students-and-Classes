@@ -2,7 +2,7 @@ import { useState, useEffect } from "react";
 
 // Form component to create, update, and add classes to a student
 function PersonForm({
-  studentToEdit,
+  resetStudent,
   blankStudent,
   createStudent,
   updateStudent,
@@ -16,8 +16,8 @@ function PersonForm({
 
   useEffect(() => {
     // When "Edit" is clicked, populate the form with that student's data
-    setStudent(studentToEdit);
-  }, [studentToEdit]);
+    setStudent(resetStudent);
+  }, [resetStudent]);
 
   // Handle changes to text/number/email inputs
   function handleChange(e) {

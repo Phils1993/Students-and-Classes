@@ -17,7 +17,7 @@ function App() {
   // State for all students
   const [students, setStudents] = useState([]);
   // State for the student currently being edited
-  const [studentToEdit, setStudentToEdit] = useState(blankStudent);
+  const [resetStudent, setStudentToEdit] = useState(blankStudent);
   // API base URL
   const apiUrl = "http://localhost:3000";
   // State for available classes
@@ -96,7 +96,7 @@ function App() {
       {/* Form for creating/updating students */}
       <PersonForm
         blankStudent={blankStudent}
-        studentToEdit={studentToEdit}
+        resetStudent={resetStudent}
         createStudent={createStudent}
         updateStudent={updateStudent}
         addClassToStudent={addClassToStudent}
