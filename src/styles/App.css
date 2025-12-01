@@ -1,0 +1,168 @@
+/* General app container */
+.app-container {
+  background-color: #f0f0f0; /* light grey background */
+  min-height: 100vh;
+  padding: 20px;
+  font-family: Arial, sans-serif;
+  display: flex;
+  flex-direction: column; /* stack content vertically */
+  gap: 20px; /* space between sections */
+}
+
+/* Main title */
+.app-title {
+  text-align: center;
+  color: #0077cc; /* blue */
+  margin-bottom: 20px;
+}
+
+/* Section titles */
+.section-title {
+  color: #cc0077; /* pink */
+  margin-bottom: 10px;
+}
+
+/* Student table */
+.student-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.student-table th,
+.student-table td {
+  border: 1px solid #ddd;
+  padding: 8px;
+  text-align: left;
+}
+
+.student-table th {
+  background-color: #0077cc; /* blue header */
+  color: white;
+}
+
+.student-table tr:nth-child(even) {
+  background-color: #f9f9f9;
+}
+
+/* Form styling */
+.person-form {
+  background: white;
+  padding: 15px;
+  margin-bottom: 20px;
+  border-radius: 5px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.form label {
+  display: block;
+  margin-top: 10px;
+  font-weight: bold;
+  color: #333;
+}
+
+.form input,
+.form select {
+  width: 100%;
+  padding: 6px;
+  margin-top: 5px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+/* Buttons container */
+.form-actions {
+  display: flex;
+  flex-wrap: wrap; /* allow buttons to wrap on small screens */
+  gap: 10px;
+  margin-top: 15px;
+}
+
+/* Buttons */
+.btn {
+  flex: 1; /* buttons share available space */
+  min-width: 120px; /* prevent buttons from shrinking too small */
+  padding: 8px 12px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  color: white;
+  font-weight: bold;
+  text-align: center;
+}
+
+.btn-create {
+  background-color: #0077cc; /* blue */
+}
+
+.btn-update {
+  background-color: #cc0077; /* pink */
+}
+
+.btn-add {
+  background-color: #00aa88; /* teal */
+}
+
+.btn-reset {
+  background-color: #666; /* grey */
+}
+
+.btn-delete {
+  background-color: #cc0000; /* red */
+}
+
+.btn-edit {
+  background-color: #ffaa00; /* orange */
+}
+
+.btn:hover {
+  opacity: 0.9;
+}
+
+/* Responsive design with media queries */
+@media (max-width: 768px) {
+  /* On tablets and smaller screens */
+  .app-container {
+    padding: 10px;
+  }
+
+  .student-table th,
+  .student-table td {
+    padding: 6px;
+    font-size: 14px;
+  }
+
+  .form-actions {
+    flex-direction: column; /* stack buttons vertically */
+  }
+
+  .btn {
+    width: 100%; /* buttons take full width */
+  }
+}
+
+@media (max-width: 480px) {
+  /* On phones */
+  .student-table {
+    font-size: 12px;
+  }
+
+  .student-table th,
+  .student-table td {
+    padding: 4px;
+  }
+
+  .form input,
+  .form select {
+    font-size: 14px;
+  }
+
+  .btn {
+    font-size: 14px;
+    padding: 6px;
+  }
+}
